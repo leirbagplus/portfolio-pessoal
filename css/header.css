@@ -1,0 +1,100 @@
+header {
+  position: fixed;
+
+  top: 35px;
+  left: 35px;
+
+  z-index: 3;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: white;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+.logo {
+  width: 75px;
+  height: 75px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 4px;
+
+  margin-right: 8px;
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+}
+.nav-menu {
+  display: flex;
+
+  align-items: center;
+
+  border-radius: 2px;
+
+  overflow: hidden;
+}
+#menu-btn {
+  width: 80px;
+  height: 80px;
+  background-color: white;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 8px;
+}
+#menu-btn span {
+  width: 28px;
+
+  height: 2px;
+
+  background: #111;
+
+  transition: 0.4s;
+}
+#nav {
+  display: flex;
+
+  gap: 40px;
+
+  width: 0;
+
+  overflow: hidden;
+
+  transition: 0.45s;
+
+  white-space: nowrap;
+}
+#nav a {
+  text-decoration: none;
+
+  color: #111;
+
+  font-weight: 500;
+}
+.nav-menu.open #nav {
+  width: 180px;
+
+  padding-right: 40px;
+}
+.nav-menu.open span:nth-child(1) {
+  transform: rotate(45deg) translateY(7px);
+}
+
+.nav-menu.open span:nth-child(2) {
+  transform: rotate(-45deg) translateY(-7px);
+}

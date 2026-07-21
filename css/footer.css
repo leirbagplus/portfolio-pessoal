@@ -1,0 +1,82 @@
+footer {
+  background: #111;
+
+  color: #eee;
+
+  padding: 80px 8% 35px;
+}
+
+.footer-content {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  gap: 80px;
+
+  padding-bottom: 50px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-content h2 {
+  font-size: 2.4rem;
+
+  font-family: "Ibarra Real Nova", serif;
+
+  margin-bottom: 20px;
+}
+
+.footer-content p {
+  color: #999;
+
+  max-width: 450px;
+
+  font-family: "Im Fell Great Prime", serif;
+
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.footer-links a {
+  color: #eee;
+
+  text-decoration: none;
+
+  font-size: 1rem;
+
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f2b126;
+
+  transform: translateX(8px);
+}
+
+.footer-bottom {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding-top: 30px;
+
+  color: #777;
+
+  font-size: 0.9rem;
+}
+@media (max-width: 500px) {
+  .footer-content {
+    flex-direction: column;
+  }
+}
