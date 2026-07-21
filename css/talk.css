@@ -1,0 +1,132 @@
+#talk {
+  min-height: 100vh;
+
+  background: #f7f7f5;
+
+  color: #111;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  gap: 200px;
+  align-items: center;
+
+  padding: 120px 8%;
+  padding-bottom: 0px;
+}
+
+#talk .container {
+  width: min(900px, 100%);
+}
+
+#talk h2 {
+  font-size: 4rem;
+
+  font-family: "Idiqlat", serif;
+  font-weight: lighter;
+
+  margin-bottom: 20px;
+
+  color: #111;
+}
+
+#talk p {
+  font-size: 1.1rem;
+
+  color: #555;
+
+  margin-bottom: 70px;
+
+  max-width: 650px;
+
+  line-height: 1.8;
+}
+
+#talk form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 40px;
+}
+
+#talk input,
+#talk textarea {
+  width: 100%;
+
+  border: none;
+
+  border-bottom: 2px solid #d6d6d6;
+
+  background: transparent;
+
+  padding: 18px 5px;
+
+  font-size: 1rem;
+
+  transition: 0.35s;
+
+  outline: none;
+}
+
+#talk textarea {
+  resize: none;
+
+  min-height: 180px;
+}
+
+#talk input:focus,
+#talk textarea:focus {
+  border-color: #f2b126;
+}
+
+#talk label {
+  font-size: 0.9rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 2px;
+
+  color: #888;
+}
+
+#talk button {
+  align-self: flex-start;
+
+  padding: 20px 45px;
+
+  font-family: "Idiqlat", serif;
+
+  font-weight: lighter;
+
+  border: none;
+
+  background: #111;
+
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+#talk button:hover {
+  background: #f2b126;
+
+  color: #111;
+
+  transform: translateY(-5px);
+}
+
+.formulario {
+  width: 360px;
+  padding: 30px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffdf9;
+}

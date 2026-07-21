@@ -1,0 +1,29 @@
+@import url(header.css);
+@import url(home.css);
+@import url(about.css);
+@import url(talk.css);
+@import url(footer.css);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+
+  background: #f4f7fa;
+
+  color: #223040;
+
+  overflow-x: hidden;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
