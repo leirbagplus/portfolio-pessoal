@@ -15,7 +15,7 @@
 
   background:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-    url("/resources/mountain.jpg");
+    url("../resources/mountain.jpg");
 
   background-size: cover;
   background-position: center;
